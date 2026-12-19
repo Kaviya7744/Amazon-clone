@@ -94,7 +94,7 @@ function renderOrders() {
     ordersGrid.innerHTML = `
       <div>
         You haven't placed any orders yet.
-        <a class="link-primary" href="amazon.html">Start shopping</a>
+        <a class="link-primary" href="index.html">Start shopping</a>
       </div>
     `;
     return;
