@@ -1,0 +1,150 @@
+.header-div{
+  background-color:black;
+  height:55px;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items: center;
+  padding-left:15px;
+  padding-right:15px;
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+
+  border-bottom-color: rgb(228,228,228);
+  border-bottom-width:1px;
+  border-bottom-style:solid;
+  z-index: 100;
+  cursor: pointer;
+}
+.amazon-logo{
+  width:93px;
+  height:40px;
+  margin-left:20px;
+  margin-top:10px;
+}
+
+.input-div{
+  margin-left:100px;
+}
+.middle-section{
+  
+  flex:1;
+  margin-left:70px;
+  margin-right:35px;
+  max-width:500px;
+  display:flex;
+  align-items:center;
+}
+.search-button{
+   position:relative;
+  display:flex;
+ justify-content:center;
+ align-items:center;
+}
+.search-bar{
+       width: 0px;
+    font-size: 16px;
+    height: 38px;
+    padding-left: 15px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    flex: 1 1 0%;
+    border-width: medium;
+    border-style: none;
+    border-color: currentcolor;
+    border-image: none;
+}
+.search-icon{
+    height:30px;
+  background-color: rgb(255, 204, 0);
+   width:25px;
+   font-size: smaller;
+}
+.search-button{
+background-color: rgb(254, 189, 105);
+    width: 45px;
+    height: 40px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    flex-shrink: 0;
+    border-width: medium;
+    border-style: none;
+    border-color: currentcolor;
+    border-image: none;
+    cursor:pointer;
+  }
+.search-button:active{
+  opacity:0.5;
+
+}
+
+.return-text{
+ display:block;
+ font-size:18px;
+  color:white;
+}
+.orders-text{
+   display:block;
+ font-size:18px;
+  color:white;
+}
+.returnandorder{
+  display:inline-block;
+  margin-right:60px;
+}
+.cartandzero{
+  display:inline-block;
+}
+.order-link.header-link{
+  display:inline-block;
+  cursor:pointer;
+  padding:6px;
+  border-radius:2px;
+  text-decoration:none;
+  border-width:1px;
+  border-style:solid;
+  border-color:rgba(0,0,0,0);
+  border-image:none;
+}
+.order-text{
+  display:block;
+  font-size:15px;
+  font-weight:700;
+  color: white;
+}
+.header-div.right-section{
+  width: 180px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: end;
+}
+.cart-icon{
+  width:50px;
+ 
+
+}
+.cart-link{
+  color:white;
+  display: flex;
+  align-items: center;
+  position:relative;
+}
+.cart-quantity{
+ color: rgb(240, 136, 4);
+    font-size: 16px;
+    font-weight: 700;
+    position: absolute;
+    top: 4px;
+    left: 18px;
+    width: 26px;
+    text-align: center;
+}
+.cart-text{
+  margin-top: 12px;
+    font-size: 15px;
+    font-weight: 700;
+}

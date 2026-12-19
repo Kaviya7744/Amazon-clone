@@ -1,0 +1,106 @@
+.product-image{
+ width:150px;
+ height:150px;
+  margin-top:60px;
+display:inline-block;
+}
+.products-grid{
+  max-width:100%;
+  max-height:100%;
+  padding-top: 40px;
+    padding-bottom: 25px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-right: 1px solid rgb(231, 231, 231);
+    border-bottom: 1px solid rgb(231, 231, 231);
+    display: inline-block;
+}
+.product-rating-container{
+  display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.product-name{
+  font-family:Arial;
+ display:inline-block;
+  font-size:16px;
+width:250px;
+}
+.js-product-container{
+ padding-top: 40px;
+    padding-bottom: 25px;
+    padding-left: 25px;
+    padding-right: 25px;
+    border-right: 1px solid rgb(231, 231, 231);
+    border-bottom: 1px solid rgb(231, 231, 231);
+    display: inline-block;
+   
+}
+.product-image-container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    margin-bottom: 20px;
+ 
+}
+
+.js-add-to-cart-button{
+  background-color: rgb(251, 213, 43);
+  height:30px;
+  border:none;
+  border-radius:20px;
+  width:180px;
+  font-family:Arial;
+cursor:pointer;
+}
+.added-to-cart-message{
+  color: rgb(6, 125, 98);
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    opacity: 0;
+}
+.added-to-cart-message img{
+  height:20px;
+  margin-right:5px;
+}
+img{
+  overflow-clip-margin:content-box;
+  overflow:clip;
+}
+.product-rating-count{
+  color:rgb(48, 48, 247);
+  display:inline-block;
+  margin-left:9px;
+  margin-top:10px;
+}
+.product-rating-stars{
+width:100px;
+}
+.limit-to-2-lines{
+  display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden
+}
+.product-quantity-container{
+  margin-bottom:17px;
+}
+.product-spacer{
+  flex: 1;
+}
+.products-price{
+  font-weight: 700;
+    margin-bottom: 10px;
+}
+select{
+  color: rgb(33, 33, 33);
+    background-color: rgb(240, 240, 240);
+    border: 1px solid rgb(213, 217, 217);
+    border-radius: 8px;
+    padding: 3px 5px;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(213, 217, 217, 0.5);
+}
